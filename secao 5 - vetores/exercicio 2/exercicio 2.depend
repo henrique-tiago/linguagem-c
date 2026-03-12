@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1772039748 source:c:\users\user\desktop\cursos udemy\c\secao 5\exercicio 2\main.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+

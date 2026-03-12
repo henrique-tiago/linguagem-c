@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1771071509 source:c:\users\user\desktop\cursos udemy\c\tabela ascii\main.c
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+

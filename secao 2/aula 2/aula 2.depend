@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1770163001 source:c:\users\user\desktop\cursos udemy\c\aula 2\main.c
+	<stdio.h>
+	<stdlib.h>
+
+1770168547 source:c:\users\user\desktop\cursos udemy\c\aula 2\variaveis.c
+	<stdio.h>
+	<stdlib.h>
+

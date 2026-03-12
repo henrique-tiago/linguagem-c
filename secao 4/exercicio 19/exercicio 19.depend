@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1771870212 source:c:\users\user\desktop\cursos udemy\c\secao 4\exercicio 19\main.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+

@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1771252451 source:c:\users\user\desktop\cursos udemy\c\secao 3\exercicio quatro\main.c
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+

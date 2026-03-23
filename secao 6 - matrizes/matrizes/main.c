@@ -3,27 +3,27 @@
 
 /*
 MATRIZ:
-Uma matriz é um conjunto de dados organizado em forma de tabela,
+Uma matriz Ã© um conjunto de dados organizado em forma de tabela,
 com linhas e colunas (estrutura bidimensional).
 
 Exemplo:
 [linha][coluna]
 
-É como uma planilha do Excel:
-- Primeiro índice = linha
-- Segundo índice = coluna
+Ã‰ como uma planilha do Excel:
+- Primeiro Ã­ndice = linha
+- Segundo Ã­ndice = coluna
 */
 
 int main()
 {
     /*
-    Declaração da matriz:
+    DeclaraÃ§Ã£o da matriz:
     int matriz[5][3];
 
     Significa:
     - 5 linhas
     - 3 colunas
-    - Total de 15 posições (5 x 3)
+    - Total de 15 posiÃ§Ãµes (5 x 3)
     */
 
     int matriz[5][3], n, m;
@@ -42,7 +42,7 @@ int main()
 
     /*
     Exibindo os valores da matriz.
-    Aqui percorremos novamente todas as posições.
+    Aqui percorremos novamente todas as posiÃ§Ãµes.
     */
     printf("\n\nValores digitados:\n");
     for(n = 0; n < 5; n++){
@@ -70,8 +70,8 @@ int matriz[2][4] = {
     {5, 6, 7, 8}
 };
 
-OBSERVAÇÕES IMPORTANTES:
-- Os índices sempre começam em 0.
+OBSERVAÃ‡Ã•ES IMPORTANTES:
+- Os Ã­ndices sempre comeÃ§am em 0.
 - matriz[0][0] = primeira linha, primeira coluna.
 - Para percorrer matrizes, usamos loops aninhados (for dentro de for).
 */

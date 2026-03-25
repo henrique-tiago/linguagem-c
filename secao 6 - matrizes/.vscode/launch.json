@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": ".",
-      "program": "build/Debug/outDebug",
+      "cwd": "c:/Users/user/Desktop/cursos udemy/C/secao 6 - matrizes/matrizes/exercicio dia 5",
+      "program": "c:/Users/user/Desktop/cursos udemy/C/secao 6 - matrizes/matrizes/exercicio dia 5/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [

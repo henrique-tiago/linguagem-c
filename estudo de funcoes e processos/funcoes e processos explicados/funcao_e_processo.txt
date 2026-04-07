@@ -1,0 +1,134 @@
+===============================
+FUNÇÕES E PROCEDIMENTOS EM C
+===============================
+
+📌 O QUE SÃO
+Funções e procedimentos servem para dividir o programa em partes menores e reutilizáveis.
+
+✔ Função → retorna valor
+✔ Procedimento → não retorna valor (void)
+
+-------------------------------
+📌 FUNÇÃO (com retorno)
+-------------------------------
+int soma(int a, int b){
+    return a + b;
+}
+
+Uso:
+int resultado = soma(5, 3);
+
+-------------------------------
+📌 PROCEDIMENTO (sem retorno)
+-------------------------------
+void mensagem(){
+    printf("Olá!\n");
+}
+
+Uso:
+mensagem();
+
+-------------------------------
+📌 PARÂMETROS
+-------------------------------
+São valores que a função recebe.
+
+int dobro(int x){
+    return x * 2;
+}
+
+-------------------------------
+📌 BIBLIOTECA math.h
+-------------------------------
+#include <math.h>
+
+Funções comuns:
+sqrt(x) → raiz quadrada
+pow(a,b) → potência
+ceil(x) → arredonda pra cima
+floor(x) → arredonda pra baixo
+
+-------------------------------
+📌 STRING (MANUAL)
+-------------------------------
+String em C termina com '\0'
+
+Exemplo de strlen manual:
+int tamanho(char str[]){
+    int i = 0;
+    while(str[i] != '\0'){
+        i++;
+    }
+    return i;
+}
+
+-------------------------------
+📌 PROCEDIMENTO COM STRING
+-------------------------------
+void imprimir(char str[]){
+    printf("%s\n", str);
+}
+
+-------------------------------
+📌 ESCOPO DE VARIÁVEIS
+-------------------------------
+
+🔹 Local:
+Existe apenas dentro da função
+
+void func(){
+    int x = 10;
+}
+
+🔹 Global:
+Existe no programa todo
+
+int x = 10;
+
+void func(){
+    printf("%d", x);
+}
+
+⚠ Evitar globais sempre que possível
+
+-------------------------------
+📌 MATRIZES EM FUNÇÕES
+-------------------------------
+
+Imprimir matriz:
+void imprimirMatriz(int m[3][3]){
+    for(int i=0;i<3;i++){
+        for(int j=0;j<3;j++){
+            printf("%d ", m[i][j]);
+        }
+        printf("\n");
+    }
+}
+
+-------------------------------
+Somar linha da matriz:
+int somarLinha(int m[3][3], int linha){
+    int soma = 0;
+    for(int j=0;j<3;j++){
+        soma += m[linha][j];
+    }
+    return soma;
+}
+
+-------------------------------
+📌 BOAS PRÁTICAS
+-------------------------------
+✔ Criar funções pequenas
+✔ Cada função faz uma coisa
+✔ Evitar variáveis globais
+✔ Nome claro nas funções
+✔ Reutilizar código
+
+-------------------------------
+📌 RESUMO FINAL
+-------------------------------
+Função → calcula e retorna
+Procedimento → executa ação
+Parâmetros → entrada de dados
+Return → saída da função
+Escopo → onde a variável existe

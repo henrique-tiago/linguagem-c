@@ -1,0 +1,109 @@
+/*
+========================================================
+STRUCT (ESTRUTURA) EM C
+========================================================
+
+O que é:
+Uma struct é um tipo de dado que permite agrupar
+variáveis de diferentes tipos em um único bloco.
+
+Serve para representar entidades do mundo real,
+como Pessoa, Produto, Aluno, etc.
+
+========================================================
+DEFINIÇÃO
+========================================================
+*/
+
+struct Pessoa {
+    char nome[50];
+    int idade;
+    float altura;
+};
+
+/*
+========================================================
+EXEMPLO BÁSICO
+========================================================
+*/
+
+#include <stdio.h>
+#include <string.h>
+
+int main() {
+
+    struct Pessoa p1;
+
+    // Atribuindo valores
+    p1.idade = 25;
+    p1.altura = 1.75;
+    strcpy(p1.nome, "Tiago");
+
+    // Exibindo
+    printf("Nome: %s\n", p1.nome);
+    printf("Idade: %d\n", p1.idade);
+    printf("Altura: %.2f\n", p1.altura);
+
+    return 0;
+}
+
+/*
+========================================================
+ACESSO AOS CAMPOS
+========================================================
+Usa-se o operador ponto (.)
+*/
+
+p1.idade = 30;
+
+/*
+========================================================
+USO COM TYPEDEF (FORMA MAIS USADA)
+========================================================
+Evita escrever "struct" toda hora
+*/
+
+typedef struct {
+    char nome[50];
+    int idade;
+    float altura;
+} Pessoa;
+
+/*
+Uso:
+Pessoa p1;
+p1.idade = 20;
+*/
+
+/*
+========================================================
+STRUCT COM VETOR
+========================================================
+*/
+
+Pessoa pessoas[3];
+
+pessoas[0].idade = 18;
+pessoas[1].idade = 25;
+
+/*
+========================================================
+STRUCT COM PONTEIRO
+========================================================
+*/
+
+Pessoa p1;
+Pessoa *ptr = &p1;
+
+ptr->idade = 40; // equivalente a p1.idade
+
+/*
+========================================================
+RESUMO
+========================================================
+- struct agrupa dados diferentes
+- melhora a organização
+- representa entidades reais
+- muito usada com vetores e ponteiros
+========================================================
+*/

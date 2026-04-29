@@ -1,0 +1,151 @@
+AULA: PONTEIROS EM C (BASE PRÁTICA)
+==> Codigo base:
+
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(){
+
+    int idade = 30;
+    char sexo = 'f';
+    
+    int *ptr_i = &idade;
+    char *ptr_s = &sexo;
+    printf("\nA idade: %d", idade);
+    printf("\nO sexo: %c\n", sexo);
+
+    printf("\nO endereco da variavel idade: %p o valor: %d", &idade, idade);
+    printf("\nO endereco da variavel sexo: %p o valor: %c", &sexo, sexo);
+    printf("\nO endereco do ponteiro idade:  %p o valor armazenado: %p o valor apontado: %d", &ptr_i, ptr_i, *ptr_i);
+    printf("\nO endereco do ponteiro sexo:  %p o valor armazenado: %p o valor apontado: %c", &ptr_s, ptr_s, *ptr_s);
+    
+    return 0;
+}
+
+-----------------------------------------------------------------------------------------------------------------------------
+1. O QUE É UM PONTEIRO
+
+Um ponteiro é uma variável que armazena o endereço de memória de outra variável.
+
+Exemplo:
+int *ptr_i = &idade;
+
+* &idade → pega o endereço da variável
+* ptr_i → armazena esse endereço
+* *ptr_i → acessa o valor armazenado naquele endereço
+
+-------------------------------------------------------------------------------------------------------------------------------
+2. VARIÁVEIS NORMAIS
+
+int idade = 30;
+char sexo = 'f';
+
+Cada variável tem:
+
+* um valor
+* um endereço na memória
+
+-------------------------------------------------------------------------------------------------------------------------------
+
+3. PONTEIROS
+
+int *ptr_i = &idade;
+char *ptr_s = &sexo;
+
+Agora temos:
+
+ptr_i → guarda o endereço de idade
+ptr_s → guarda o endereço de sexo
+
+-------------------------------------------------------------------------------------------------------------------------------
+
+4. OPERADORES IMPORTANTES
+
+& (endereço)
+Retorna o endereço da variável
+
+Exemplo:
+&idade
+
+* (desreferência)
+  Acessa o valor armazenado no endereço
+
+Exemplo:
+*ptr_i
+
+-------------------------------------------------------------------------------------------------------------------------------
+
+5. TRÊS NÍVEIS IMPORTANTES
+
+Para um ponteiro, sempre pense em:
+
+1. Endereço do ponteiro
+   &ptr_i
+
+2. Valor armazenado no ponteiro (endereço da variável)
+   ptr_i
+
+3. Valor apontado
+   *ptr_i
+
+-------------------------------------------------------------------------------------------------------------------------------
+
+6) PRINTF NO CÓDIGO
+
+printf("%p", &idade);
+Mostra o endereço da variável
+
+printf("%p", ptr_i);
+Mostra o endereço armazenado no ponteiro
+
+printf("%d", *ptr_i);
+Mostra o valor apontado
+
+-------------------------------------------------------------------------------------------------------------------------------
+
+7. VISUALIZAÇÃO
+
+Exemplo mental:
+
+idade = 30
+endereço: 0x100
+
+ptr_i = 0x100
+endereço do ptr_i: 0x200
+
+Representação:
+
+[0x100] → 30
+[0x200] → 0x100
+
+-------------------------------------------------------------------------------------------------------------------------------
+
+8. TESTE PRÁTICO
+
+Adicione no código:
+
+*ptr_i = 50;
+
+Resultado:
+A variável idade passa a valer 50
+
+-------------------------------------------------------------------------------------------------------------------------------
+
+9. ERROS COMUNS
+
+* Confundir ptr_i com *ptr_i
+* Esquecer o tipo do ponteiro
+* Usar ponteiro sem inicializar
+
+-------------------------------------------------------------------------------------------------------------------------------
+
+10. PARA QUE SERVEM PONTEIROS
+
+* Manipulação direta de memória
+* Passagem por referência em funções
+* Trabalhar com arrays
+* Uso com structs
+* Alocação dinâmica (malloc)
+
+						
+						FIM DA AULA
